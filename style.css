@@ -1,0 +1,225 @@
+
+
+/* Body */
+body {
+    background-color: rgb(248, 210, 253);
+}
+
+
+/* Title */
+.title {
+    background-color: white;
+    padding: 0px 16px;
+    padding-bottom: 16px;
+    border-radius: 12px;
+    border-top: 16px solid purple;
+}
+
+.title>.account{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/* Email */
+.email {
+    background-color: white;
+    padding: 10px 16px;
+    padding-bottom: 32px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.email>h1 {
+    font-size: 18px;
+    font-weight: 100;
+}
+
+.email>h1>span {
+    color: red;
+}
+
+.email>input {
+    outline: none;
+    border: none;
+    border-bottom: 1px solid gray;
+    width: 300px;
+    margin-top: 10px;
+}
+
+
+/* Name */
+.name {
+    background-color: white;
+    padding: 10px 16px;
+    padding-bottom: 32px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.name>h1 {
+    font-size: 18px;
+    font-weight: 100;
+}
+
+.name>h1>span {
+    color: red;
+}
+
+.name>input {
+    outline: none;
+    border: none;
+    border-bottom: 1px solid gray;
+    width: 300px;
+    margin-top: 10px;
+}
+
+/* Designation */
+.designation {
+    background-color: white;
+    padding: 10px 16px;
+    padding-bottom: 32px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.designation>h1 {
+    font-size: 18px;
+    font-weight: 100;
+}
+
+.designation>h1>span {
+    color: red;
+}
+
+.designation>input {
+    outline: none;
+    border: none;
+    border-bottom: 1px solid gray;
+    width: 300px;
+    margin-top: 10px;
+}
+
+
+/* Business */
+.business {
+    background-color: white;
+    padding: 10px 16px;
+    padding-bottom: 16px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.business>h1 {
+    font-size: 18px;
+    font-weight: 100;
+}
+
+.business>h1>span {
+    color: red;
+}
+
+.business>div {
+    display: flex;
+    align-items: center;
+}
+
+.business>.other{
+    width: fit-content;
+}
+
+.business>div>input[type="text"] {
+    width: 300px;
+    height: 30px;
+    margin-left: 20px;
+    outline: none;
+    border: none;
+    border-bottom: 2px solid gray;
+}
+
+.business>.b5{
+    margin-right: 12px;
+}
+
+
+/* Start date */
+.startdate {
+    background-color: white;
+    padding: 10px 16px;
+    padding-bottom: 32px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.startdate>h1 {
+    font-size: 18px;
+    font-weight: 100;
+}
+
+.startdate>h1>span {
+    color: red;
+}
+
+.startdate>p {
+    color: gray;
+}
+
+.startdate>input {
+    outline: none;
+    border: none;
+    border-bottom: 1px solid gray;
+    width: 300px;
+    margin-top: 10px;
+}
+
+/* End date */
+.enddate {
+    background-color: white;
+    padding: 10px 16px;
+    padding-bottom: 32px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.enddate>h1 {
+    font-size: 18px;
+    font-weight: 100;
+}
+
+.enddate>h1>span {
+    color: red;
+}
+
+.enddate>p {
+    color: gray;
+}
+
+.enddate>input {
+    outline: none;
+    border: none;
+    border-bottom: 1px solid gray;
+    width: 300px;
+    margin-top: 10px;
+}
+
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.buttons>.submit {
+    background-color: purple;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.buttons>.clear {
+    color: purple;
+    cursor: pointer;
+}
