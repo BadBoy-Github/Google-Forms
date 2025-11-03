@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Google Forms</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap" rel="stylesheet">
   </head>
   <body>
     <div class="title">
@@ -13,28 +16,30 @@
       <hr />
       <div class="account">
         <div class="link">
-          <a href="">elayabarathiedison@gmail.com</a>
-          <a href="">Switch account</a>
+          <a href="" class="mail">elayabarathiedison@gmail.com</a>
+          <a href="" class="swiacc">Switch account</a>
         </div>
-        <div class="image">cloud image</div>
+        <div class="image">
+          <img src="/upload.png" alt="vloud" class="img">
+        </div>
       </div>
       <hr />
-      <p class="req">* indicated required question</p>
+      <p class="req"><span>*</span> indicated required question</p>
     </div>
 
     <div class="email">
         <h1 for="">Email: <span>*</span></h1>
-        <input type="text" placeholder="Your email">
+        <input type="text" placeholder="Your email" required>
     </div>
 
     <div class="name">
         <h1 for="">Name: <span>*</span></h1>
-        <input type="text" placeholder="Your name">
+        <input type="text" placeholder="Your name" required>
     </div>
 
     <div class="designation">
         <h1>Designation: <span>*</span></h1>
-        <input type="text" placeholder="Your designation">
+        <input type="text" placeholder="Your designation" required>
     </div>
     <div class="business">
         <h1>Business purpose <span>*</span></h1>
@@ -47,12 +52,12 @@
     <div class="startdate">
         <h1>Start date <span>*</span></h1>
         <p>Date</p>
-        <input type="date"title="start date">
+        <input type="date"title="start date" required>
     </div>
     <div class="enddate">
         <h1>End date <span>*</span></h1>
         <p>Date</p>
-        <input type="date"title="end date">
+        <input type="date"title="end date" required>
     </div>
     <div class="buttons">
       <div class="submit">Submit</div>

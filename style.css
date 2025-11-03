@@ -3,6 +3,9 @@
 /* Body */
 body {
     background-color: rgb(248, 210, 253);
+    font-family: "Momo Trust Display", sans-serif;
+        font-weight: 400;
+        font-style: normal;
 }
 
 
@@ -18,7 +21,35 @@ body {
 .title>.account{
     display: flex;
     justify-content: space-between;
+    padding-top: 10px;
 }
+
+.title>.account>.link {
+    font-size: 14px;
+    font-weight: 100;
+    color: gray;
+    text-decoration: none;
+}
+
+.title>.account>.link >.mail{
+    margin-right: 6px;
+}
+
+.title>.account>.image>.img {
+    height: 30px;
+    width: 30px;
+}
+
+.title>.req {
+    font-size: 14px;
+    font-weight: 100;
+}
+
+.title>.req>span{
+    color: red;
+}
+
+
 
 
 /* Email */
@@ -141,6 +172,11 @@ body {
     margin-right: 12px;
 }
 
+.business>div>p {
+    font-size: 14px;
+    font-weight: 100;
+}
+
 
 /* Start date */
 .startdate {
@@ -162,6 +198,7 @@ body {
 
 .startdate>p {
     color: gray;
+    font-size: 12px;
 }
 
 .startdate>input {
@@ -192,6 +229,7 @@ body {
 
 .enddate>p {
     color: gray;
+    font-size: 12px;
 }
 
 .enddate>input {
